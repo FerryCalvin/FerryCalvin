@@ -1,4 +1,4 @@
-# Hi, I'm Fairnanda Kurnia Gusty 👋
+# Hi, I'm Fairnanda Kurnia Gusty
 
 Informatics Engineering student at **Universitas Airlangga**, focused on building practical **Full-Stack Web**, **IoT**, **Automation**, and **Applied AI** systems.
 
